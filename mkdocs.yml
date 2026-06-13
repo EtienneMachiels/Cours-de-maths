@@ -1,0 +1,30 @@
+site_name: Cours de Maths — M. Machiels
+theme:
+  name: material
+  language: fr
+  palette:
+    primary: indigo
+    accent: indigo
+  features:
+    - navigation.sections
+    - navigation.expand
+    - toc.integrate
+
+nav:
+  - Accueil: index.md
+  - "2025-2026":
+    - Première spécialité:
+      - Chapitre 4 — Dérivation: 2025-2026/Première spé/Chapitre 4 Dérivation/index.md
+      - Chapitre 5 — Trigonométrie: 2025-2026/Première spé/Chapitre 5 trigonométrie/index.md
+      - Chapitre 6 — Application de la dérivation: 2025-2026/Première spé/Chapitre 6 Application de la dérivation/index.md
+      - Chapitre 7 — Vecteurs & produit scalaire: 2025-2026/Première spé/Chapitre 7 Vecteurs - produit scalaire/index.md
+      - Chapitre 8 — Exponentielle: 2025-2026/Première spé/Chapitre 8 Exponentielle/index.md
+      - Chapitre 9 — Variable aléatoire: 2025-2026/Première spé/Chapitre 9 Variable aléatoire/index.md
+    - Seconde:
+      - Chapitre 5 — Fonctions: 2025-2026/Seconde/Chapitre 5 Fonctions/index.md
+      - Chapitre 6 — Géométrie: 2025-2026/Seconde/Chapitre 6 Géométrie/index.md
+      - Chapitre 7 — Vecteurs: 2025-2026/Seconde/Chapitre 7 Vecteurs/index.md
+      - Chapitre 8 — Probabilités: 2025-2026/Seconde/Chapitre 8 Probabilités/index.md
+      - Chapitre 9 — Inéquations & Fonctions affines: 2025-2026/Seconde/Chapitre 9 Inéquations. Fonctions affines/index.md
+      - Chapitre 10 — Statistiques: 2025-2026/Seconde/Chapitre 10 Statistiques/index.md
+      
